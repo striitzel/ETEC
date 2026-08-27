@@ -1,0 +1,15 @@
+SITE — DIA DA ESCOLA-FAMÍLIA
+Etec de Embu | 28/08/2026
+
+Arquivos:
+- index.html
+- style.css
+- script.js
+
+Para visualizar:
+1. Abra a pasta.
+2. Dê duplo clique em index.html.
+
+Para publicar:
+- Netlify: arraste a pasta ou o arquivo ZIP para o Netlify Drop.
+- GitHub Pages: envie os três arquivos para um repositório e ative o Pages.
